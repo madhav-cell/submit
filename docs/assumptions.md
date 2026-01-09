@@ -1,0 +1,3 @@
+- Recent sales = last 30 days
+- One primary supplier per product
+- Threshold defined by product type

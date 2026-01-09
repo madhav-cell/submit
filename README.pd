@@ -1,0 +1,33 @@
+# StockFlow – Inventory Management System (B2B SaaS)
+
+This repository contains a solution for a take-home case study involving:
+- Code review & debugging
+- Database design
+- API implementation for low-stock alerts
+
+## Tech Stack
+- Node.js
+- Express.js
+- Sequelize ORM
+- MySQL / PostgreSQL
+
+## Features
+- Product & inventory management
+- Multi-warehouse support
+- Supplier relationships
+- Low-stock alert API
+- Transaction-safe operations
+
+## API Endpoints
+
+### Create Product
+POST /api/products
+
+### Low Stock Alerts
+GET /api/companies/:companyId/alerts/low-stock
+
+## How to Run
+```bash
+npm install
+cp .env.example .env
+npm start

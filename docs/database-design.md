@@ -1,0 +1,5 @@
+- Products are global
+- Inventory links products to warehouses
+- SKUs are unique
+- Suppliers mapped via join table
+- Bundles supported via self-referencing table
